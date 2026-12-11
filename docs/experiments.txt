@@ -1,2 +1,2 @@
 # folder | display label | optional URL of data folder
-gaea_retro_demo|RRFS demo (Gaea)
+gaea_retro_demo|RRFS demo (Gaea)|https://raw.githubusercontent.com/LiaofanLin-NOAA/rrfs_obs_impact_demo/main/data/gaea_retro_demo/
