@@ -1,3 +1,4 @@
 # folder | display label | optional URL of data folder
+gaea_rrfsv2c_demo01|RRFS-demo-1214 (Gaea)
 gaea_retro_demo|RRFS demo (Gaea)
 ursa_retro_demo|RRFS demo (Ursa)
